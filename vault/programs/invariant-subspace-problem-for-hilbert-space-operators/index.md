@@ -27,6 +27,8 @@ Does every bounded linear operator T on an infinite-dimensional separable comple
 
 - [[programs/invariant-subspace-problem-for-hilbert-space-operators/pm-101-formalize|Formalize Invariant Subspace Problem for Hilbert Space Operators in Lean 4]] `verified` · w20
 - [[programs/invariant-subspace-problem-for-hilbert-space-operators/pm-101-frontier|Map barriers, subcases & attack frontier for Invariant Subspace Problem for Hilbert Space Operators]] `verified` · w30
+- [[programs/invariant-subspace-problem-for-hilbert-space-operators/frt_4999fa2e1c9c|Push the frontier: Invariant Subspace Problem for Hilbert Space Operators]] `verified` · w60
+- [[programs/invariant-subspace-problem-for-hilbert-space-operators/task_343e80e8cd6b1b97|Distinguish compact commutators from a compact in the commutant]] `verified` · w10
 
 <!-- agihome:end -->
 

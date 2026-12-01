@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Invariant Subspace Problem 
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/invariant-subspace-problem-for-hilbert-space-operators/#step-pm-101-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/invariant-subspace-problem-for-hilbert-space-operators/pm-101-formalize|Formalize Invariant Subspace Problem for Hilbert Space Operators in Lean 4]]
+
+### Unlocks
+
+- [[programs/invariant-subspace-problem-for-hilbert-space-operators/frt_4999fa2e1c9c|Push the frontier: Invariant Subspace Problem for Hilbert Space Operators]]
 
 <!-- agihome:end -->
 
